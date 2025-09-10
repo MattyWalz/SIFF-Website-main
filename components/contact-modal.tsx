@@ -49,12 +49,17 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
               target="_blank"
               rel="noopener noreferrer"
 <<<<<<< HEAD
+<<<<<<< HEAD
               aria-label="Follow us on LinkedIn"
               className="text-gray-700 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
 =======
               className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer"
               aria-label="LinkedIn"
 >>>>>>> 42d7286 (Update contact modal styles for LinkedIn and Instagram links. Adjusted spacing and improved button styling for better user experience.)
+=======
+              className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer hover:scale-110 transform transition-all duration-200"
+              aria-label="Follow us on LinkedIn"
+>>>>>>> ddd4620 (Refine contact modal link styles for LinkedIn and Instagram. Ensured consistent button styling across both links for improved visual coherence.)
             >
               <Linkedin className="h-5 w-5" />
             </a>
@@ -63,16 +68,20 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
               target="_blank"
               rel="noopener noreferrer"
 <<<<<<< HEAD
+<<<<<<< HEAD
               aria-label="Follow us on Instagram"
               className="text-gray-700 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
 =======
               className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer"
               aria-label="Instagram"
 >>>>>>> 42d7286 (Update contact modal styles for LinkedIn and Instagram links. Adjusted spacing and improved button styling for better user experience.)
+=======
+              className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer hover:scale-110 transform transition-all duration-200"
+              aria-label="Follow us on Instagram"
+>>>>>>> ddd4620 (Refine contact modal link styles for LinkedIn and Instagram. Ensured consistent button styling across both links for improved visual coherence.)
             >
               <Instagram className="h-5 w-5" />
             </a>
-            <div className="flex-1" />
           </div>
 
         </div>

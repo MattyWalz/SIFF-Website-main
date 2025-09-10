@@ -62,7 +62,7 @@ export default function StandardFootballPage() {
           <div className="prose prose-lg max-w-none">
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-4">Partnership Overview</h2>
             <p className="text-gray-600 mb-6">
-              Standard Football has built a reputation for combining rigorous data, financial modeling, and industry insight to shape how clubs, leagues, and investors understand the football landscape. Partnering with them gives our members the chance to engage directly with applied analytics and finance in sport. Together, we'll be working on projects that give our members direct experience in the practical side of football finance, including league and club research, financial analysis, editorial projects, and valuation research across more than 40 competitions worldwide.
+              Standard Football has built a reputation for combining rigorous data, financial modeling, and industry insight to shape how clubs, leagues, and investors understand the football landscape. Through partnering with them, we have the chance to engage directly with applied analytics and finance in sport. Together, we'll be working on projects that give direct experience in the practical side of football finance, including league and club research, financial analysis, editorial projects, and valuation research. This partnership will allow us to contribute to Standard Football's platform while learning first-hand how data, finance, and strategy come together in the football industry.
             </p>
 
             <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">Key Working Areas</h3>
