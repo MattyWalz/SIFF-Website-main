@@ -51,12 +51,12 @@ export default function PartnershipsPage() {
                   </div>
                 </CardContent>
               </Card>
-
+              
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <CardContent className="p-4">
                   <h4 className="font-serif font-semibold text-lg text-gray-900 mb-2">Standard Football</h4>
                   <p className="text-gray-600 text-sm mb-3">
-                    Combining rigorous data, financial modeling, and industry insight to shape football landscape understanding
+                    Combining rigorous data, financial modeling, and industry insight to shape how clubs, leagues, and investors understand the football landscape
                   </p>
                   <div className="flex items-center justify-between">
                     <span className="text-sm text-gray-500">20 members</span>

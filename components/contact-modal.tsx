@@ -43,25 +43,36 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
             Follow us on LinkedIn or Instagram to get notified when they open.
           </p>
 
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
             <a
               href="https://www.linkedin.com/company/bocconi-students-for-football-finance/"
               target="_blank"
               rel="noopener noreferrer"
+<<<<<<< HEAD
               aria-label="Follow us on LinkedIn"
               className="text-gray-700 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
+=======
+              className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer"
+              aria-label="LinkedIn"
+>>>>>>> 42d7286 (Update contact modal styles for LinkedIn and Instagram links. Adjusted spacing and improved button styling for better user experience.)
             >
-              <Linkedin className="h-6 w-6" />
+              <Linkedin className="h-5 w-5" />
             </a>
             <a
               href="https://www.instagram.com/siff.official/"
               target="_blank"
               rel="noopener noreferrer"
+<<<<<<< HEAD
               aria-label="Follow us on Instagram"
               className="text-gray-700 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
+=======
+              className="inline-flex items-center justify-center rounded-md border border-gray-300 p-2 text-gray-900 hover:bg-gray-50 cursor-pointer"
+              aria-label="Instagram"
+>>>>>>> 42d7286 (Update contact modal styles for LinkedIn and Instagram links. Adjusted spacing and improved button styling for better user experience.)
             >
-              <Instagram className="h-6 w-6" />
+              <Instagram className="h-5 w-5" />
             </a>
+            <div className="flex-1" />
           </div>
 
         </div>
