@@ -51,6 +51,7 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
               aria-label="Follow us on LinkedIn"
               className="text-gray-700 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
 =======
@@ -64,6 +65,10 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 =======
               className="inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:text-[#156BBC] cursor-pointer hover:scale-110 transform transition-all duration-200"
 >>>>>>> fb11aa7 (Enhance contact modal link styles by removing borders and updating text colors for LinkedIn and Instagram. Improved hover effects for a more engaging user experience.)
+=======
+              aria-label="Follow us on LinkedIn"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-gray-300 text-gray-900 hover:bg-gray-50 cursor-pointer transition-colors"
+>>>>>>> 755312d (WIP before syncing)
             >
               <Linkedin className="h-5 w-5" />
             </a>
@@ -71,6 +76,7 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
               href="https://www.instagram.com/siff.official/"
               target="_blank"
               rel="noopener noreferrer"
+<<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
@@ -87,10 +93,13 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 =======
               className="inline-flex items-center justify-center rounded-md p-2 text-gray-700 hover:text-[#156BBC] cursor-pointer hover:scale-110 transform transition-all duration-200"
 >>>>>>> fb11aa7 (Enhance contact modal link styles by removing borders and updating text colors for LinkedIn and Instagram. Improved hover effects for a more engaging user experience.)
+=======
+              aria-label="Follow us on Instagram"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-gray-300 text-gray-900 hover:bg-gray-50 cursor-pointer transition-colors"
+>>>>>>> 755312d (WIP before syncing)
             >
               <Instagram className="h-5 w-5" />
             </a>
-            <div className="flex-1" />
           </div>
 
         </div>
