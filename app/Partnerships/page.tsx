@@ -51,6 +51,25 @@ export default function PartnershipsPage() {
                   </div>
                 </CardContent>
               </Card>
+
+              <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <CardContent className="p-4">
+                  <h4 className="font-serif font-semibold text-lg text-gray-900 mb-2">Standard Football</h4>
+                  <p className="text-gray-600 text-sm mb-3">
+                    Combining rigorous data, financial modeling, and industry insight to shape football landscape understanding
+                  </p>
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm text-gray-500">20 members</span>
+                    <Button
+                      size="sm"
+                      className="bg-[#156BBC] hover:bg-blue-700 text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
+                      onClick={() => (window.location.href = "/Partnerships/standard-football")}
+                    >
+                      View Details
+                    </Button>
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
 
@@ -58,15 +77,6 @@ export default function PartnershipsPage() {
           <div>
             <h3 className="font-serif font-semibold text-2xl text-gray-900 mb-6">Upcoming Partnerships</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
-                <CardContent className="p-4">
-                  <h4 className="font-serif font-semibold text-lg text-gray-900 mb-2">Standard Football</h4>
-                  <p className="text-gray-600 text-sm mb-3">Transforming football decisions through data-driven player valuations, salary insights, and transfer simulations.</p>
-                  <div className="flex items-center justify-between">
-                  </div>
-                </CardContent>
-              </Card>
-              
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
                 <CardContent className="p-4">
                   <h4 className="font-serif font-semibold text-lg text-gray-900 mb-2">Stryde</h4>
