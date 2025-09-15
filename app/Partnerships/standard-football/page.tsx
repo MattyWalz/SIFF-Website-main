@@ -67,11 +67,11 @@ export default function StandardFootballPage() {
 
             <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">Key Working Areas</h3>
             <ul className="list-disc list-inside text-gray-600 mb-6 space-y-2">
-              <li>League and Club Research</li>
-              <li>Financial Analysis</li>
-              <li>Editorial Projects</li>
-              <li>Valuation Research</li>
-              <li>Data Analytics</li>
+              <li>League and club research</li>
+              <li>Financial modeling and analysis</li>
+              <li>Editorial and platform projects</li>
+              <li>Club and league valuations</li>
+              <li>Applied football analytics</li>
             </ul>
 
             <div className="flex flex-col sm:flex-row gap-4">
