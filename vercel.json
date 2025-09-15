@@ -9,5 +9,9 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    { "source": "/partnerships", "destination": "/Partnerships" },
+    { "source": "/Partnerships/(.*)", "destination": "/partnerships/$1" }
   ]
 }
