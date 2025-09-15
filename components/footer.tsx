@@ -33,7 +33,7 @@ export function Footer() {
                 <Instagram className="h-5 w-5" />
               </Link>
               <Link
-                href="https://www.linkedin.com/company/students-for-international-football-finance/posts/?feedView=all"
+                href="https://www.linkedin.com/company/students-for-international-football-finance/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-[#156BBC] transition-colors cursor-pointer hover:scale-110 transform duration-200"
