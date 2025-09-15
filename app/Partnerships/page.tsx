@@ -22,14 +22,12 @@ export default function PartnershipsPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Standard Football - first */}
               <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-14 h-14 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
                   SF
                 </div>
                 <div>
                   <h3 className="font-serif font-semibold text-xl text-gray-900">Standard Football</h3>
-                  <p className="text-gray-700 mt-2 mb-3">
-                    Combining data analysis, financial modeling, and editorial projects forms the foundation of this partnership. Members will gain hands-on exposure to how data, finance, and strategy intersect in football, while contributing to Standard Football’s platform and developing practical industry experience. They will also engage in league and club research, valuation work, and applied analytics, bridging academic knowledge with real-world football finance.
-                  </p>
+                  <p className="text-gray-700 mt-2 mb-3">Applied analytics and valuation work at the intersection of data, finance, and editorial.</p>
                   <Link href="/partnerships/standard-football" className="text-[#156BBC] font-semibold hover:underline">
                     View Details →
                   </Link>
@@ -38,7 +36,7 @@ export default function PartnershipsPage() {
 
               {/* Matix Capital */}
               <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-14 h-14 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
                   MC
                 </div>
                 <div>
@@ -60,7 +58,7 @@ export default function PartnershipsPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Stryde */}
               <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm">
-                <div className="flex-shrink-0 w-14 h-14 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 font-bold">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 font-bold">
                   SY
                 </div>
                 <div>
@@ -71,7 +69,7 @@ export default function PartnershipsPage() {
 
               {/* Football League Investment Thesis */}
               <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-14 h-14 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
+                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
                   FL
                 </div>
                 <div>
