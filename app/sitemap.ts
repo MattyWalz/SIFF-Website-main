@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/partnerships`,
+      url: `${baseUrl}/Partnerships`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,

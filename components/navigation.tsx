@@ -9,7 +9,7 @@ import Image from "next/image"
 
 const navigationItems = [
   { name: "About", href: "/about" },
-  { name: "Partnerships", href: "/partnerships" },
+  { name: "Partnerships", href: "/Partnerships" },
   { name: "Articles", href: "/articles" },
 ]
 
