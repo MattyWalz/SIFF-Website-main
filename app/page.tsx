@@ -152,13 +152,13 @@ export default function HomePage() {
               <CardContent className="p-6">
                 <div className="text-sm text-[#156BBC] font-semibold mb-2">FEATURED PARTNERSHIP</div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">
-                  Matix Capital
+                  Standard Football
                 </h3>
                 <p className="text-gray-600 mb-4">
-                  Brazil's preeminent football M&amp;A firm, behind the transformative Botafogo deal
+                  Combining rigorous data, financial modeling, and industry insight to shape how clubs, leagues, and investors understand the football landscape
                 </p>
                 <Link
-                  href="/Partnerships/football-league-investment-thesis"
+                  href="/Partnerships/standard-football"
                   onClick={handleNavClick}
                   className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
                 >
