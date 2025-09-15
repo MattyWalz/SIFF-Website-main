@@ -20,7 +20,7 @@ export default function ArticlesPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Link href="/articles/payroll-efficiency-2025" className="group rounded-2xl border bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-blue-50 to-gray-100">
+              <div className="relative h-80 bg-gradient-to-br from-blue-50 to-gray-100">
                 <img
                   src="/UCL-Ball.jpeg"
                   alt="UEFA Champions League football"
