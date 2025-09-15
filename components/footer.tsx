@@ -58,7 +58,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/Partnerships"
+                  href="/partnerships"
                   onClick={handleNavClick}
                   className="text-gray-300 hover:text-[#156BBC] transition-colors cursor-pointer hover:underline"
                 >

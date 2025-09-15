@@ -21,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/Partnerships`,
+      url: `${baseUrl}/partnerships`,
       lastModified: currentDate,
       changeFrequency: 'weekly',
       priority: 0.8,
@@ -33,13 +33,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/Partnerships/football-league-investment-thesis`,
+      url: `${baseUrl}/partnerships/football-league-investment-thesis`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/Partnerships/matix-capital`,
+      url: `${baseUrl}/partnerships/matix-capital`,
       lastModified: currentDate,
       changeFrequency: 'monthly',
       priority: 0.7,

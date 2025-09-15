@@ -158,7 +158,7 @@ export default function HomePage() {
                   Combining data analysis, financial modeling, and editorial projects. This partnership will allow our members to gain hands-on exposure to how data, finance, and strategy intersect in football, while allowing them to contribute to Standard Football’s platform and gain practical industry experience. Members will also engage in league and club research, valuation work, and applied analytics, bridging academic knowledge with real-world football finance.
                 </p>
                 <Link
-                  href="/Partnerships/standard-football"
+                  href="/partnerships/standard-football"
                   onClick={handleNavClick}
                   className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
                 >
