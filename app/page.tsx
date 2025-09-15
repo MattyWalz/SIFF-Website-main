@@ -154,35 +154,42 @@ export default function HomePage() {
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">
                   Standard Football
                 </h3>
-                <p className="text-gray-600 mb-4">
-                  Combining data analysis, financial modeling, and editorial projects forms the foundation of this partnership. Members will gain hands-on exposure to how data, finance, and strategy intersect in football, while contributing to Standard Football’s platform and developing practical industry experience. They will also engage in league and club research, valuation work, and applied analytics, bridging academic knowledge with real-world football finance.
+                <p className="text-gray-600 mb-6">
+                  Applied analytics and valuation work at the intersection of data, finance, and editorial.
                 </p>
-                <Link
-                  href="/partnerships/standard-football"
-                  onClick={handleNavClick}
-                  className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
-                >
-                  View Partnership →
-                </Link>
+                <div className="mt-auto">
+                  <Link
+                    href="/partnerships/standard-football"
+                    onClick={handleNavClick}
+                    className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
+                  >
+                    View Partnership →
+                  </Link>
+                </div>
               </CardContent>
             </Card>
 
             {/* Latest Article */}
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-6">
-                <div className="text-sm text-gray-700 font-semibold mb-2">LATEST ARTICLE</div>
-                <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">Coming Soon</h3>
+                <div className="text-sm text-[#156BBC] font-semibold mb-2">LATEST ARTICLE</div>
+                <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">Money Provides. Efficiency Protects.</h3>
                 <p className="text-gray-600 mb-4">
-                  We're working on exciting new articles and insights. Stay tuned for our latest research and analysis
-                  in football finance.
+                  Why wagebill efficiency, not just wealth, defined the 2024/25 season across Europe.
                 </p>
-                <Link
-                  href="/articles"
-                  onClick={handleNavClick}
-                  className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
-                >
-                  View Articles →
-                </Link>
+                <div className="flex items-center justify-between mb-6">
+                  <span className="text-sm text-gray-500">By Matthew Walzer & Andreas Manolopoulos</span>
+                  <span className="bg-[#156BBC] text-white px-2 py-1 rounded-full text-xs font-medium">8 min read</span>
+                </div>
+                <div className="mt-auto">
+                  <Link
+                    href="/articles/payroll-efficiency-2025"
+                    onClick={handleNavClick}
+                    className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
+                  >
+                    Read Article →
+                  </Link>
+                </div>
               </CardContent>
             </Card>
           </div>

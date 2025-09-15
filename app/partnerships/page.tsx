@@ -8,45 +8,33 @@ export default function PartnershipsPage() {
       <Navigation />
 
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h1 className="font-serif font-bold text-3xl sm:text-4xl text-gray-900 mb-4">Partnerships</h1>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Explore our active collaborations and upcoming projects.
-            </p>
+            <h1 className="font-serif font-bold text-3xl sm:text-4xl text-gray-900 mb-4">Our Partnerships</h1>
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Real working partnerships with industry leaders</p>
           </div>
 
           {/* Active Partnerships */}
-          <div className="mb-10">
+          <div className="mb-12">
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Active Partnerships</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {/* Standard Football - first */}
-              <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
-                  SF
-                </div>
-                <div>
-                  <h3 className="font-serif font-semibold text-xl text-gray-900">Standard Football</h3>
-                  <p className="text-gray-700 mt-2 mb-3">Applied analytics and valuation work at the intersection of data, finance, and editorial.</p>
-                  <Link href="/partnerships/standard-football" className="text-[#156BBC] font-semibold hover:underline">
-                    View Details →
-                  </Link>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-items-center">
+              {/* Standard Football */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Standard Football</h3>
+                <p className="text-gray-700 text-sm mt-2">Combining rigorous data, financial modeling, and industry insight to shape football landscape understanding</p>
+                <div className="flex items-center justify-between mt-6">
+                  <span className="text-gray-500 text-sm">20 members</span>
+                  <Link href="/partnerships/standard-football" className="inline-flex items-center rounded-md bg-[#156BBC] px-4 py-2 text-white text-sm font-medium hover:bg-[#0f5aa3]">View Details</Link>
                 </div>
               </div>
 
               {/* Matix Capital */}
-              <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
-                  MC
-                </div>
-                <div>
-                  <h3 className="font-serif font-semibold text-xl text-gray-900">Matix Capital</h3>
-                  <p className="text-gray-700 mt-2 mb-3">
-                    A research-driven collaboration focusing on investment strategies in the football ecosystem with exposure to valuation and market analysis.
-                  </p>
-                  <Link href="/partnerships/matix-capital" className="text-[#156BBC] font-semibold hover:underline">
-                    View Details →
-                  </Link>
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Matix Capital</h3>
+                <p className="text-gray-700 text-sm mt-2">Brazil's preeminent football M&A firm, behind the transformative Botafogo deal</p>
+                <div className="flex items-center justify-between mt-6">
+                  <span className="text-gray-500 text-sm">10 members</span>
+                  <Link href="/partnerships/matix-capital" className="inline-flex items-center rounded-md bg-[#156BBC] px-4 py-2 text-white text-sm font-medium hover:bg-[#0f5aa3]">View Details</Link>
                 </div>
               </div>
             </div>
@@ -54,33 +42,12 @@ export default function PartnershipsPage() {
 
           {/* Upcoming Partnerships */}
           <div>
-            <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Upcoming</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Upcoming Partnerships</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-items-center">
               {/* Stryde */}
-              <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-500 font-bold">
-                  SY
-                </div>
-                <div>
-                  <h3 className="font-serif font-semibold text-xl text-gray-900">Stryde</h3>
-                  <p className="text-gray-700 mt-2 mb-3">Details coming soon.</p>
-                </div>
-              </div>
-
-              {/* Football League Investment Thesis */}
-              <div className="flex items-start gap-4 p-6 rounded-2xl border bg-white shadow-sm hover:shadow-md transition-shadow">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-[#156BBC]/10 flex items-center justify-center text-[#156BBC] font-bold">
-                  FL
-                </div>
-                <div>
-                  <h3 className="font-serif font-semibold text-xl text-gray-900">Football League Investment Thesis</h3>
-                  <p className="text-gray-700 mt-2 mb-3">
-                    Analytical project exploring league-level investment opportunities using applied valuation frameworks and data.
-                  </p>
-                  <Link href="/partnerships/football-league-investment-thesis" className="text-[#156BBC] font-semibold hover:underline">
-                    View Details →
-                  </Link>
-                </div>
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Stryde</h3>
+                <p className="text-gray-700 text-sm mt-2">Democratizing access to equity in clubs, enabling fans and investors alike to participate in the growth of the game.</p>
               </div>
             </div>
           </div>

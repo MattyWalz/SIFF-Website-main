@@ -2,12 +2,14 @@ import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
 
 export function middleware(request: NextRequest) {
-  // Check if the request is HTTP (not HTTPS)
-  if (request.headers.get('x-forwarded-proto') === 'http') {
-    // Redirect to HTTPS
-    const url = request.nextUrl.clone()
-    url.protocol = 'https:'
-    return NextResponse.redirect(url, 301)
+  // Only enforce HTTPS in production to avoid interfering with local dev
+  if (process.env.NODE_ENV === 'production') {
+    // Check if the request is HTTP (not HTTPS)
+    if (request.headers.get('x-forwarded-proto') === 'http') {
+      const url = request.nextUrl.clone()
+      url.protocol = 'https:'
+      return NextResponse.redirect(url, 301)
+    }
   }
   
   return NextResponse.next()

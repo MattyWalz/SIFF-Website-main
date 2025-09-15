@@ -2,54 +2,43 @@
 
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
-import { Button } from "@/components/ui/button"
-import { TrendingUp } from "lucide-react"
-import { useState } from "react"
+import Link from "next/link"
 
 export default function ArticlesPage() {
-  const [showAllArticles, setShowAllArticles] = useState(false)
-
   return (
     <div className="min-h-screen">
       <Navigation />
 
-      {/* Hero Section */}
-      <section className="pt-28 pb-16 bg-gradient-to-br from-blue-50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="font-serif font-bold text-4xl sm:text-5xl text-gray-900 mb-6">Insights from the Field</h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover the latest research, analysis, and thought leadership in football finance from our community of
-              experts and researchers.
-            </p>
-          </div>
+      <section className="pt-28 pb-10 bg-gradient-to-br from-blue-50 to-white">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="font-serif font-bold text-4xl sm:text-5xl text-gray-900 mb-4">Insights from the Field</h1>
+          <p className="text-lg text-gray-600">Research, analysis, and thought leadership in football finance</p>
         </div>
       </section>
 
-      {/* Featured Article */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <div className="max-w-2xl mx-auto">
-              <div className="w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-8 bg-blue-400">
-                <TrendingUp className="h-12 w-12 text-[#156BBC] text-white" />
+      <section className="py-12 bg-white">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <Link href="/articles/payroll-efficiency-2025" className="group rounded-2xl border bg-white shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden">
+              <div className="relative h-48 bg-gradient-to-br from-blue-50 to-gray-100">
+                <img
+                  src="/UCL-Ball.jpeg"
+                  alt="UEFA Champions League football"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+                <div className="absolute top-4 right-4">
+                  <span className="bg-[#156BBC] text-white px-3 py-1 rounded-full text-sm font-medium">8 min read</span>
+                </div>
               </div>
-              <h2 className="font-serif font-bold text-3xl sm:text-4xl text-gray-900 mb-6">Coming Soon</h2>
-              <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                We're working hard to bring you insightful articles and research pieces on football finance. Our team is
-                preparing comprehensive analysis and thought leadership content that will be available soon.
-              </p>
-              <p className="text-gray-500 mb-8">
-                Stay tuned for expert insights on transfer markets, Financial Fair Play regulations, stadium economics,
-                youth development ROI, and much more.
-              </p>
-              <Button
-                className="bg-[#156BBC] hover:bg-blue-700 text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
-                onClick={() => (window.location.href = "mailto:info@siff.org?subject=Article Updates")}
-              >
-                Get Notified When Articles Are Published
-              </Button>
-            </div>
+              <div className="p-6">
+                <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3 group-hover:text-[#156BBC] transition-colors">Money Provides. Efficiency Protects.</h3>
+                <p className="text-gray-600 mb-4 text-sm leading-relaxed">Why wagebill efficiency, not just wealth, defined the 2024/25 season across Europe. A comprehensive analysis of how clubs managed their financial resources.</p>
+                <div className="flex items-center justify-between">
+                  <span className="text-sm text-gray-500">By Matthew Walzer & Andreas Manolopoulos</span>
+                  <span className="text-[#156BBC] font-medium group-hover:underline">Read article →</span>
+                </div>
+              </div>
+            </Link>
           </div>
         </div>
       </section>
