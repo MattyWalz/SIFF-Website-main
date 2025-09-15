@@ -45,7 +45,7 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 
           <div className="flex items-center gap-4">
             <a
-              href="https://www.linkedin.com/company/bocconi-students-for-football-finance/"
+              href="https://www.linkedin.com/company/students-for-international-football-finance/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Follow us on LinkedIn"

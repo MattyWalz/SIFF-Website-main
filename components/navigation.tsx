@@ -45,7 +45,7 @@ export function Navigation() {
               ))}
               <Button
                 className="bg-[#156BBC] hover:bg-[#0f5aa3] text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
-                onClick={() => window.open('https://www.linkedin.com/company/students-for-international-football-finance/', '_blank')}
+                onClick={() => setIsContactOpen(true)}
               >
                 Join Us
               </Button>
@@ -83,7 +83,7 @@ export function Navigation() {
                     className="w-full bg-[#156BBC] hover:bg-[#0f5aa3] text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
                     onClick={() => {
                       setIsOpen(false)
-                      window.open('https://www.linkedin.com/company/students-for-international-football-finance/', '_blank')
+                      setIsContactOpen(true)
                     }}
                   >
                     Join Us
