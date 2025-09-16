@@ -49,6 +49,12 @@ export default function PartnershipsPage() {
                 <h3 className="font-serif font-semibold text-lg text-gray-900">Stryde</h3>
                 <p className="text-gray-700 text-sm mt-2">Democratizing access to equity in clubs, enabling fans and investors alike to participate in the growth of the game.</p>
               </div>
+
+              {/* The Football Banker */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">The Football Banker</h3>
+                <p className="text-gray-700 text-sm mt-2">Partnering to build The Footballer's Finance Curriculum, a simple and practical way to teach players about money.</p>
+              </div>
             </div>
           </div>
         </div>
