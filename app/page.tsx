@@ -8,9 +8,15 @@ import { TrendingUp, Users, Globe, NetworkIcon } from "lucide-react"
 import Link from "next/link"
 import { ContactModal } from "@/components/contact-modal"
 import { useState } from "react"
+import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 export default function HomePage() {
   const [isContactModalOpen, setIsContactModalOpen] = useState(false)
+
+  // Scroll animation hooks for bubbles
+  const bubble1 = useScrollAnimation({ animationType: 'bounce', delay: 0 })
+  const bubble2 = useScrollAnimation({ animationType: 'bounce', delay: 200 })
+  const bubble3 = useScrollAnimation({ animationType: 'bounce', delay: 400 })
 
   const handleNavClick = () => {
     window.scrollTo({ top: 0, behavior: "smooth" })
@@ -98,7 +104,10 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC]">
+                <div 
+                  ref={bubble1.ref}
+                  className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC] ${bubble1.animationClasses}`}
+                >
                   <Globe className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Global Perspective</h3>
@@ -111,7 +120,10 @@ export default function HomePage() {
 
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC]">
+                <div 
+                  ref={bubble2.ref}
+                  className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC] ${bubble2.animationClasses}`}
+                >
                   <Users className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Collaborative Research</h3>
@@ -124,7 +136,10 @@ export default function HomePage() {
 
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC]">
+                <div 
+                  ref={bubble3.ref}
+                  className={`w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6 bg-[#156BBC] ${bubble3.animationClasses}`}
+                >
                   <NetworkIcon className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Industry Impact</h3>

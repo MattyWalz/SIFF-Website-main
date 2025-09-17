@@ -1,16 +1,19 @@
+"use client"
+
 import { Navigation } from "@/components/navigation"
 import { Footer } from "@/components/footer"
 import { Card, CardContent } from "@/components/ui/card"
 import { Heart, Target, Award, Lightbulb, Handshake } from "lucide-react"
-import type { Metadata } from "next"
-
-export const metadata: Metadata = {
-  title: "About SIFF - Students for International Football Finance",
-  description: "Learn about SIFF - Students for International Football Finance. Discover our story, mission, vision, and values in the football finance world.",
-  keywords: "Students for International Football Finance, SIFF, football finance, student association, Bocconi University, financial fair play, transfer market economics",
-}
+import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 export default function AboutPage() {
+  // Scroll animation hooks for bubbles
+  const missionBubble = useScrollAnimation({ animationType: 'float', delay: 0 })
+  const visionBubble = useScrollAnimation({ animationType: 'float', delay: 200 })
+  const integrityBubble = useScrollAnimation({ animationType: 'bounce', delay: 0 })
+  const collaborationBubble = useScrollAnimation({ animationType: 'bounce', delay: 200 })
+  const innovationBubble = useScrollAnimation({ animationType: 'bounce', delay: 400 })
+
   return (
     <div className="min-h-screen">
       <Navigation />
@@ -65,7 +68,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <Card className="border-0 shadow-lg">
               <CardContent className="p-8">
-                <div className="w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mb-6">
+                <div 
+                  ref={missionBubble.ref}
+                  className={`w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mb-6 ${missionBubble.animationClasses}`}
+                >
                   <Target className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-2xl text-gray-900 mb-4">Our Mission</h3>
@@ -79,7 +85,10 @@ export default function AboutPage() {
 
             <Card className="border-0 shadow-lg">
               <CardContent className="p-8">
-                <div className="w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mb-6">
+                <div 
+                  ref={visionBubble.ref}
+                  className={`w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mb-6 ${visionBubble.animationClasses}`}
+                >
                   <Lightbulb className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-2xl text-gray-900 mb-4">Our Vision</h3>
@@ -104,7 +113,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6">
+                <div 
+                  ref={integrityBubble.ref}
+                  className={`w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6 ${integrityBubble.animationClasses}`}
+                >
                   <Heart className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Integrity</h3>
@@ -117,7 +129,10 @@ export default function AboutPage() {
 
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6">
+                <div 
+                  ref={collaborationBubble.ref}
+                  className={`w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6 ${collaborationBubble.animationClasses}`}
+                >
                   <Handshake className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Collaboration</h3>
@@ -130,7 +145,10 @@ export default function AboutPage() {
 
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6">
+                <div 
+                  ref={innovationBubble.ref}
+                  className={`w-16 h-16 bg-[#156BBC] rounded-full flex items-center justify-center mx-auto mb-6 ${innovationBubble.animationClasses}`}
+                >
                   <Award className="h-8 w-8 text-white" />
                 </div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-4">Innovation</h3>
