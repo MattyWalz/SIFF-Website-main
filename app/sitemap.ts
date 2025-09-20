@@ -6,46 +6,64 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Get current date for lastModified
   const currentDate = new Date()
   
-  // Define your static routes
-  const routes = [
+  // Define static routes
+  const staticRoutes = [
     {
       url: baseUrl,
       lastModified: currentDate,
-      changeFrequency: 'weekly',
+      changeFrequency: 'weekly' as const,
       priority: 1,
     },
     {
       url: `${baseUrl}/about`,
       lastModified: currentDate,
-      changeFrequency: 'monthly',
+      changeFrequency: 'monthly' as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/partnerships`,
       lastModified: currentDate,
-      changeFrequency: 'weekly',
+      changeFrequency: 'weekly' as const,
       priority: 0.8,
     },
     {
       url: `${baseUrl}/articles`,
       lastModified: currentDate,
-      changeFrequency: 'weekly',
+      changeFrequency: 'weekly' as const,
       priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/partnerships/football-league-investment-thesis`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/partnerships/matix-capital`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly',
-      priority: 0.7,
     },
   ]
 
-  return routes
+  // Define dynamic content routes
+  const articles = [
+    'italian-football-regional-analysis',
+    'payroll-efficiency-2025'
+  ]
+
+  const partnerships = [
+    'football-league-investment-thesis',
+    'matix-capital',
+    'standard-football',
+    'the-football-banker'
+  ]
+
+  // Generate article routes
+  const articleRoutes = articles.map((article) => ({
+    url: `${baseUrl}/articles/${article}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  // Generate partnership routes
+  const partnershipRoutes = partnerships.map((partnership) => ({
+    url: `${baseUrl}/partnerships/${partnership}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  // Combine all routes
+  return [...staticRoutes, ...articleRoutes, ...partnershipRoutes]
 }
 
