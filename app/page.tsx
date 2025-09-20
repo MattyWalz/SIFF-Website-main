@@ -188,17 +188,17 @@ export default function HomePage() {
             <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow duration-300">
               <CardContent className="p-6">
                 <div className="text-sm text-[#156BBC] font-semibold mb-2">LATEST ARTICLE</div>
-                <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">Money Provides. Efficiency Protects.</h3>
+                <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">The Regional Game: How Italian Football Reflects the Country's Divides</h3>
                 <p className="text-gray-600 mb-4">
-                  Why wagebill efficiency, not just wealth, defined the 2024/25 season across Europe.
+                  How history, economics, and ownership shape Italy's football landscape across 19 regions.
                 </p>
-                <div className="flex items-center justify-between mb-6">
-                  <span className="text-sm text-gray-500">By Matthew Walzer & Andreas Manolopoulos</span>
-                  <span className="bg-[#156BBC] text-white px-2 py-1 rounded-full text-xs font-medium">8 min read</span>
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
+                  <span className="text-sm text-gray-500">By Matthew Walzer, Victor Bopp, Dmitry Storozhenko & Akbar Khan Kharal</span>
+                  <span className="bg-[#156BBC] text-white px-3 py-1 rounded-full text-xs font-medium whitespace-nowrap self-start sm:self-auto">10 min read</span>
                 </div>
                 <div className="mt-auto">
                   <Link
-                    href="/articles/payroll-efficiency-2025"
+                    href="/articles/italian-football-regional-analysis"
                     onClick={handleNavClick}
                     className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
                   >
