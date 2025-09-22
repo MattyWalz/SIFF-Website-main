@@ -17,7 +17,7 @@ export default function PartnershipsPage() {
           {/* Active Partnerships */}
           <div className="mb-12">
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Active Partnerships</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-start">
               {/* The Football Banker */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6 flex flex-col">
                 <h3 className="font-serif font-semibold text-lg text-gray-900">The Football Banker</h3>
@@ -53,7 +53,7 @@ export default function PartnershipsPage() {
           {/* Upcoming Partnerships */}
           <div>
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Upcoming Partnerships</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-items-center">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-start">
               {/* Stryde */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
                 <h3 className="font-serif font-semibold text-lg text-gray-900">Stryde</h3>

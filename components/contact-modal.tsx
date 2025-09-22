@@ -38,9 +38,18 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 
         {/* Content */}
         <div className="p-6">
-          <p className="text-gray-800 mb-3">Applications open in late September.</p>
+          <p className="text-gray-800 mb-3">We've opened recruitment!</p>
           <p className="text-gray-600 mb-6">
-            Follow us on LinkedIn or Instagram to get notified when they open.
+            You can find the application{" "}
+            <a
+              href="https://forms.gle/NiQnbsFRRA5xE1u26"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#156BBC] underline hover:text-[#0f5aa3] transition-colors cursor-pointer"
+            >
+              here
+            </a>
+            .
           </p>
 
           <div className="flex items-center gap-4">
