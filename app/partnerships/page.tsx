@@ -7,12 +7,15 @@ export default function PartnershipsPage() {
     <div className="min-h-screen">
       <Navigation />
 
-      <section className="py-20 bg-white">
+      <section className="pt-28 pb-10 bg-gradient-to-br from-blue-50 to-white">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="font-serif font-bold text-4xl sm:text-5xl text-gray-900 mb-4">Our Partnerships</h1>
+          <p className="text-lg text-gray-600">Real working partnerships with industry leaders</p>
+        </div>
+      </section>
+
+      <section className="py-12 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h1 className="font-serif font-bold text-3xl sm:text-4xl text-gray-900 mb-4">Our Partnerships</h1>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">Real working partnerships with industry leaders</p>
-          </div>
 
           {/* Active Partnerships */}
           <div className="mb-12">
@@ -54,10 +57,28 @@ export default function PartnershipsPage() {
           <div>
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Upcoming Partnerships</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-start">
-              {/* Stryde */}
+              {/* Blackbridge */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
-                <h3 className="font-serif font-semibold text-lg text-gray-900">Stryde</h3>
-                <p className="text-gray-700 text-sm mt-2">Democratizing access to equity in clubs, enabling fans and investors alike to participate in the growth of the game.</p>
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Blackbridge</h3>
+                <p className="text-gray-700 text-sm mt-2">Strategic partnership focused on football finance and investment opportunities.</p>
+              </div>
+
+              {/* Digital Athlete Ventures */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Digital Athlete Ventures</h3>
+                <p className="text-gray-700 text-sm mt-2">Exploring the intersection of digital technology and athlete investment strategies.</p>
+              </div>
+
+              {/* United World */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">United World</h3>
+                <p className="text-gray-700 text-sm mt-2">Global football network partnership for international finance and investment insights.</p>
+              </div>
+
+              {/* Analysis for Private Investor Groups */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Analysis for Private Investor Groups</h3>
+                <p className="text-gray-700 text-sm mt-2">Providing specialized financial analysis and research for private investment groups in football.</p>
               </div>
             </div>
           </div>
