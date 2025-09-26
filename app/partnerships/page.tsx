@@ -57,6 +57,12 @@ export default function PartnershipsPage() {
           <div>
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Upcoming Partnerships</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-start">
+              {/* Cobh Ramblers */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Cobh Ramblers</h3>
+                <p className="text-gray-700 text-sm mt-2">Strategic partnership with the Irish football club focused on financial analysis and investment opportunities.</p>
+              </div>
+
               {/* Blackbridge */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
                 <h3 className="font-serif font-semibold text-lg text-gray-900">Blackbridge</h3>
