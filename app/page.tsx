@@ -167,14 +167,14 @@ export default function HomePage() {
               <CardContent className="p-6">
                 <div className="text-sm text-[#156BBC] font-semibold mb-2">FEATURED PARTNERSHIP</div>
                 <h3 className="font-serif font-semibold text-xl text-gray-900 mb-3">
-                  Standard Football
+                  Blackbridge
                 </h3>
                 <p className="text-gray-600 mb-6">
-                  Applied analytics and valuation work at the intersection of data, finance, and editorial.
+                  Strategic partnership focused on football finance and investment opportunities.
                 </p>
                 <div className="mt-auto">
                   <Link
-                    href="/partnerships/standard-football"
+                    href="/partnerships/blackbridge"
                     onClick={handleNavClick}
                     className="text-[#156BBC] hover:text-[#0f5aa3] font-semibold cursor-pointer hover:underline transition-all duration-200"
                   >
