@@ -21,6 +21,15 @@ export default function PartnershipsPage() {
           <div className="mb-12">
             <h2 className="font-serif font-bold text-2xl text-gray-900 mb-6">Active Partnerships</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-start">
+              {/* Blackbridge */}
+              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6 flex flex-col">
+                <h3 className="font-serif font-semibold text-lg text-gray-900">Blackbridge</h3>
+                <p className="text-gray-700 text-sm mt-2 flex-grow">Strategic partnership focused on football finance and investment opportunities.</p>
+                <div className="flex items-center justify-between mt-6">
+                  <span className="text-gray-500 text-sm">15 members</span>
+                  <Link href="/partnerships/blackbridge" className="inline-flex items-center rounded-md bg-[#156BBC] px-4 py-2 text-white text-sm font-medium hover:bg-[#0f5aa3]">View Details</Link>
+                </div>
+              </div>
               {/* The Football Banker */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6 flex flex-col">
                 <h3 className="font-serif font-semibold text-lg text-gray-900">The Football Banker</h3>
@@ -63,11 +72,7 @@ export default function PartnershipsPage() {
                 <p className="text-gray-700 text-sm mt-2">Strategic partnership with the Irish football club focused on financial analysis and investment opportunities.</p>
               </div>
 
-              {/* Blackbridge */}
-              <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
-                <h3 className="font-serif font-semibold text-lg text-gray-900">Blackbridge</h3>
-                <p className="text-gray-700 text-sm mt-2">Strategic partnership focused on football finance and investment opportunities.</p>
-              </div>
+              
 
               {/* Digital Athlete Ventures */}
               <div className="w-full max-w-md rounded-2xl border bg-white shadow-sm p-6">
