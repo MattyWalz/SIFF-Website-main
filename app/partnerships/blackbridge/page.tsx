@@ -39,8 +39,11 @@ export default function BlackbridgePage() {
           {/* Overview */}
           <div className="mb-10">
             <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Partnership Overview</h2>
+            <p className="text-gray-700 leading-7 mb-4">
+              This collaboration with Blackbridge centers on supporting live and exploratory mandates within football M&A and investment strategy. Members contribute to developing league-level investment theses, conducting financial and strategic analyses across clubs and markets, and assisting in capital raise processes. The partnership provides practical exposure to transaction-oriented work and the analytical frameworks used in professional football finance.
+            </p>
             <p className="text-gray-700 leading-7">
-              Leveraging structured research, strategic investment insights, and editorial initiatives forms the basis of this collaboration. Members gain direct exposure to how markets, capital, and management converge in football, while shaping thought leadership and building practical skills. Work includes developing theses on emerging opportunities, evaluating comparative models, and producing accessible content, linking financial perspectives with real-world applications in the sport.
+              Details have been kept intentionally vague to protect the confidentiality and proprietary information of the firm and project stakeholders.
             </p>
           </div>
 
@@ -48,10 +51,10 @@ export default function BlackbridgePage() {
           <div className="mb-4">
             <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Key Working Areas</h2>
             <ul className="list-disc pl-6 text-gray-700 space-y-2">
-              <li>Investment Research and Strategy</li>
-              <li>Financial and Market Analysis</li>
-              <li>Comparative Models and Case Studies</li>
-              <li>Investor and Club Mapping</li>
+              <li>M&A Support</li>
+              <li>League Investment Thesis</li>
+              <li>Financial Analysis</li>
+              <li>Capital Raises</li>
             </ul>
           </div>
         </div>

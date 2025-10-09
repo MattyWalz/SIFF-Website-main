@@ -39,8 +39,11 @@ export default function DigitalAthleteVenturesPage() {
           {/* Overview */}
           <div className="mb-10">
             <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Partnership Overview</h2>
+            <p className="text-gray-700 leading-7 mb-4">
+              This collaboration with DAV centers on supporting the firm’s ongoing efforts to develop and refine a multi-club ownership (MCO) framework within European football. Members contribute to strategic and financial analysis across DAV’s portfolio initiatives, including advisory work related to Cobh Ramblers FC, helping assess structural alignment, investment potential, and long-term scalability within the model.
+            </p>
             <p className="text-gray-700 leading-7">
-              Through our partnership with Digital Athlete Ventures, SIFF will support the full execution of a professional crowdfunding campaign for a European football club. Our team will conduct market research, develop a data-driven campaign strategy, and create engaging digital content to attract investors and fans. SIFF members will work directly with DAV on campaign management, including social media, email marketing, PR, and investor relations. This collaboration not only provides hands-on experience in football finance but also strengthens SIFF’s role in innovative sports investment projects across Europe.
+              Details have been kept intentionally vague to protect the confidentiality and proprietary information of the firm and project stakeholders.
             </p>
           </div>
 
@@ -48,10 +51,10 @@ export default function DigitalAthleteVenturesPage() {
           <div className="mb-4">
             <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Key Working Areas</h2>
             <ul className="list-disc pl-6 text-gray-700 space-y-2">
-              <li>Market research and targeting</li>
-              <li>Data-driven campaign strategy</li>
-              <li>Investor relations and PR</li>
-              <li>Social and email marketing</li>
+              <li>MCO Structure & Strategy</li>
+              <li>Financial and Strategic Analysis</li>
+              <li>Club Benchmarking</li>
+              <li>Portfolio Development</li>
             </ul>
           </div>
         </div>

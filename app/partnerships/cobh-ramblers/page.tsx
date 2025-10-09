@@ -18,7 +18,7 @@ export default function CobhRamblersPage() {
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="h-8 w-8"><path d="M7.5 8.25a2.25 2.25 0 1 1 0-4.5 2.25 2.25 0 0 1 0 4.5Zm0 9a4.5 4.5 0 0 0-4.5 4.5.75.75 0 0 0 .75.75h7.5a.75.75 0 0 0 .75-.75 4.5 4.5 0 0 0-4.5-4.5Zm9-6.75a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Zm-2.25 11.25a.75.75 0 0 1-.75-.75 6 6 0 0 1 6-6 .75.75 0 0 1 .75.75v5.25a.75.75 0 0 1-.75.75h-5.25Z"/></svg>
               </div>
               <div className="text-gray-900 font-semibold text-lg">Team Size</div>
-              <div className="mt-2 text-xl text-gray-700">TBD members</div>
+              <div className="mt-2 text-xl text-gray-700">21 members</div>
             </div>
             <div className="rounded-2xl border bg-white p-8 text-center shadow-sm">
               <div className="flex justify-center mb-4 text-[#156BBC]">
@@ -39,9 +39,23 @@ export default function CobhRamblersPage() {
           {/* Overview */}
           <div className="mb-10">
             <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Partnership Overview</h2>
-            <p className="text-gray-700 leading-7">
-              Strategic partnership with the Irish football club focused on financial analysis and investment opportunities.
+            <p className="text-gray-700 leading-7 mb-4">
+              This collaboration focuses on developing and executing a comprehensive crowdfunding campaign for Cobh Ramblers FC in partnership with DAV. The project bridges strategic analysis and real-world execution, providing members with direct exposure to football investment marketing and campaign operations within a live European context.
             </p>
+            <p className="text-gray-700 leading-7">
+              Details have been kept intentionally vague to protect the confidentiality and proprietary information of the firm and project stakeholders.
+            </p>
+          </div>
+
+          {/* Key Working Areas */}
+          <div className="mb-4">
+            <h2 className="font-serif font-bold text-xl text-gray-900 mb-3">Key Working Areas</h2>
+            <ul className="list-disc pl-6 text-gray-700 space-y-2">
+              <li>Campaign Strategy</li>
+              <li>Market Analysis</li>
+              <li>Execution & Operations</li>
+              <li>Investor Engagement</li>
+            </ul>
           </div>
         </div>
       </section>
