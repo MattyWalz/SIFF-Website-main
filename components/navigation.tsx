@@ -4,8 +4,8 @@ import Link from "next/link"
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Menu, X } from "lucide-react"
-import { ContactModal } from "./contact-modal"
 import Image from "next/image"
+import { ContactModal } from "./contact-modal"
 
 const navigationItems = [
   { name: "About", href: "/about" },
@@ -47,7 +47,7 @@ export function Navigation() {
                 className="bg-[#156BBC] hover:bg-[#0f5aa3] text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
                 onClick={() => setIsContactOpen(true)}
               >
-                Join Us
+                Join Us!
               </Button>
             </div>
 
@@ -86,7 +86,7 @@ export function Navigation() {
                       setIsContactOpen(true)
                     }}
                   >
-                    Join Us
+                    Join Us!
                   </Button>
                 </div>
               </div>

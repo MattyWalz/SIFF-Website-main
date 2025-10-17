@@ -38,9 +38,9 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 
         {/* Content */}
         <div className="p-6">
-          <p className="text-gray-800 mb-3">We've opened recruitment!</p>
+          <p className="text-gray-800 mb-3">The application period has closed, but we do check periodically.</p>
           <p className="text-gray-600 mb-6">
-            You can find the application{" "}
+            If you think you'd be a good fit, apply {""}
             <a
               href="https://forms.gle/NiQnbsFRRA5xE1u26"
               target="_blank"

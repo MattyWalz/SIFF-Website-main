@@ -6,8 +6,8 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { TrendingUp, Users, Globe, NetworkIcon } from "lucide-react"
 import Link from "next/link"
-import { ContactModal } from "@/components/contact-modal"
 import { useState } from "react"
+import { ContactModal } from "@/components/contact-modal"
 import { useScrollAnimation } from "@/hooks/use-scroll-animation"
 
 export default function HomePage() {
@@ -45,7 +45,7 @@ export default function HomePage() {
                   className="bg-[#156BBC] hover:bg-[#0f5aa3] text-white cursor-pointer hover:scale-105 transform transition-all duration-200 hover:shadow-lg"
                   onClick={() => setIsContactModalOpen(true)}
                 >
-                  Join Us
+                  Join Us!
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -212,7 +212,6 @@ export default function HomePage() {
       </section>
 
       <Footer />
-
       <ContactModal isOpen={isContactModalOpen} onClose={() => setIsContactModalOpen(false)} />
     </div>
   )
