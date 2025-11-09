@@ -38,19 +38,7 @@ export function ContactModal({ isOpen, onClose }: ContactModalProps) {
 
         {/* Content */}
         <div className="p-6">
-          <p className="text-gray-800 mb-3">The application period has closed, but we do check periodically.</p>
-          <p className="text-gray-600 mb-6">
-            If you think you'd be a good fit, apply {""}
-            <a
-              href="https://forms.gle/NiQnbsFRRA5xE1u26"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#156BBC] underline hover:text-[#0f5aa3] transition-colors cursor-pointer"
-            >
-              here
-            </a>
-            .
-          </p>
+          <p className="text-gray-800 mb-6">The application period has ended and will begin again in 2026.</p>
 
           <div className="flex items-center gap-4">
             <a
