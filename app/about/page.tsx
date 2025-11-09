@@ -49,7 +49,7 @@ export default function AboutPage() {
                 industry through active working partnerships with leading firms.
               </p>
               <p>
-                SIFF now counts 47 members across all six inhabited continents, representing 30+ nationalities and
+                SIFF now counts 47 members across all six inhabited continents, representing 40+ nationalities and
                 students from universities such as Bocconi, Cambridge, the University of Chicago, NYU, NUS, and more.
                 As a student-led association, we actively partner with leading firms at the highest level to build
                 expertise and prepare the next generation of football finance professionals.
